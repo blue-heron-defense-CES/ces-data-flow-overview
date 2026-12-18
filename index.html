@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=1320">
+<meta name="robots" content="noindex"><title>CES data flows: overview</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:#dfe4ec;color:#1c2430;font:13px/1.25 "Segoe UI",system-ui,Arial,sans-serif}
+.slide{position:relative;width:1280px;height:720px;margin:24px auto;background:#fff;overflow:hidden;box-shadow:0 2px 14px rgba(20,30,50,.18)}
+h1{position:absolute;left:30px;top:20px;right:30px;font-size:27px;line-height:1.2;letter-spacing:-.3px;color:#1a2332;padding-bottom:9px;border-bottom:3px solid #f5b74a}
+.slide svg{position:absolute;left:0;top:0}
+.ln{fill:none;stroke-width:2.5}.ln.wide{stroke-width:4}
+.ln.ppl{stroke:#6b7688}.ln.read{stroke:#2b72ff}.ln.write{stroke:#1a2332}.ln.mod{stroke:#c98a14}.ln.out{stroke:#0c7a5c}
+.zone{position:absolute;border-radius:14px}
+.zone.ces{background:#fffaf0;border:1.5px solid #ecd39b}
+.zone.grp{background:#fff1d2;border:1.5px solid #e2bf74}
+.zone.tenant{background:#eef4ff;border:2px dashed #2b72ff;display:flex;align-items:center;justify-content:center;font-size:21px;color:#1a2332}
+.zl{position:absolute;top:-11px;background:#fff;font-size:12.5px;line-height:19px;font-weight:700;letter-spacing:.5px;padding:0 10px;border-radius:10px;white-space:nowrap}
+.ces .zl{left:250px;color:#8a5a00;border:1.5px solid #ecd39b}
+.grp .zl{left:128px;color:#8a5a00;border:1.5px solid #e2bf74;font-weight:600;letter-spacing:.2px}
+.tenant .zl{left:560px;color:#1b4fc0;border:1.5px solid #2b72ff}
+.people{position:absolute;background:#f4f6f9;border:2px solid #6b7688;border-radius:6px;display:flex;align-items:center;justify-content:center;gap:14px}
+.people b{font-size:21px;color:#1a2332}.people span{font-size:14.5px;color:#3c4656}
+.module{position:absolute;background:#fff;border:2.5px solid #1a2332;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;text-align:center;padding:0 10px}
+.module b{font-size:24px;color:#1a2332;line-height:1}
+.module span{font-size:13.5px;line-height:1.2;color:#3c4656}
+.pill{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;text-align:center;font-size:15px;font-weight:600;line-height:1.2;padding:5px 13px 6px;border-radius:16px;border:1.5px solid}
+.pill.big{font-size:18px;padding:6px 16px 7px;border-radius:19px;border-width:2px}
+.pill.ppl{background:#eef1f5;border-color:#6b7688;color:#2a3342}
+.pill.read{background:#e3edff;border-color:#2b72ff;color:#153a8c}
+.pill.write{background:#1a2332;border-color:#1a2332;color:#fff}
+.pill.mod{background:#ffedc4;border-color:#c98a14;color:#5a3d00}
+.pill.out{background:#dcf3ea;border-color:#0c7a5c;color:#0a5a44}
+.legend{position:absolute;left:30px;right:30px;bottom:20px;display:flex;justify-content:space-between;font-size:13.5px;color:#3c4656}
+.legend span{display:flex;align-items:center;gap:8px}
+.legend i{width:28px;height:4px;border-radius:2px}
+i.ppl{background:#6b7688}i.mod{background:#c98a14}i.write{background:#1a2332}i.read{background:#2b72ff}i.out{background:#0c7a5c}
+@page{size:13.3333in 7.5in;margin:0}
+@media print{body{background:#fff}.slide{margin:0;box-shadow:none}}
+</style></head><body>
+<div class="slide"><h1>CES data flows: overview</h1><div class='zone ces' style='left:16px;top:190px;width:1248px;height:272px'><span class='zl'>CES</span></div><div class='zone grp' style='left:350px;top:262px;width:900px;height:170px'><span class='zl'>Work from the plan</span></div><div class='zone tenant' style='left:16px;top:562px;width:1248px;height:88px'><span class='zl'>Tenant boundary</span><b>Customer's Microsoft 365 tenant</b></div><div class='people' style='left:30px;top:92px;width:1220px;height:50px'><b>People</b><span>customer staff, CES operator, assessor</span></div><svg width='1280' height='720' viewBox='0 0 1280 720' aria-hidden='true'><defs><marker id='a-ppl' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='12' markerHeight='12' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#6b7688'/></marker><marker id='a-read' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='12' markerHeight='12' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#2b72ff'/></marker><marker id='a-write' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='12' markerHeight='12' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#1a2332'/></marker><marker id='a-mod' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='12' markerHeight='12' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#c98a14'/></marker><marker id='a-out' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='12' markerHeight='12' markerUnits='userSpaceOnUse' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' fill='#0c7a5c'/></marker></defs><path d='M136 142 V287' class='ln ppl ' marker-end='url(#a-ppl)'/><path d='M800 292 V147' class='ln out ' marker-end='url(#a-out)'/><path d='M1133 142 V287' class='ln ppl ' marker-end='url(#a-ppl)'/><path d='M236 348 H344' class='ln mod wide' marker-end='url(#a-mod)'/><path d='M562 348 H677' class='ln mod ' marker-end='url(#a-mod)'/><path d='M1038 348 H923' class='ln mod ' marker-end='url(#a-mod)'/><path d='M136 562 V409' class='ln read ' marker-end='url(#a-read)'/><path d='M467 409 V557' class='ln write ' marker-end='url(#a-write)' marker-start='url(#a-write)'/><path d='M800 562 V409' class='ln read ' marker-end='url(#a-read)'/><path d='M1133 409 V557' class='ln write ' marker-end='url(#a-write)' marker-start='url(#a-write)'/></svg><div class='module' style='left:36px;top:292px;width:200px;height:112px'><b>Muster</b><span>Gathers facts, writes the plan</span></div><div class='module' style='left:372px;top:292px;width:190px;height:112px'><b>Stamper</b><span>Configures the tenant</span></div><div class='module' style='left:682px;top:292px;width:236px;height:112px'><b>EvidenceOps</b><span>Collects evidence, builds the SSP</span></div><div class='module' style='left:1038px;top:292px;width:190px;height:112px'><b>AdminOps</b><span>Makes admin changes</span></div><span class='pill ppl' style='left:136px;top:226px'>Facts and answers</span><span class='pill out' style='left:800px;top:226px'>SSP, SPRS score, POA&amp;M</span><span class='pill ppl' style='left:1133px;top:226px'>Change requests</span><span class='pill mod big' style='left:291px;top:348px'>Plan</span><span class='pill mod' style='left:622px;top:348px'>Records</span><span class='pill mod' style='left:978px;top:348px'>Records</span><span class='pill read' style='left:136px;top:512px'>Discovered facts</span><span class='pill write' style='left:467px;top:512px'>Configuration changes</span><span class='pill read' style='left:800px;top:512px'>Evidence</span><span class='pill write' style='left:1133px;top:512px'>Admin operations</span><div class='legend'><span><i class='ppl'></i>People to CES</span><span><i class='mod'></i>Between CES modules</span><span><i class='read'></i>CES reads the tenant</span><span><i class='write'></i>CES changes the tenant, then reads back</span><span><i class='out'></i>CES to people</span></div></div>
+</body></html>
